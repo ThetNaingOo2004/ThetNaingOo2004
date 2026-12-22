@@ -4,7 +4,7 @@ I build full-stack web apps, and I care about the part users never see: what hap
 
 **I'm looking for an internship, a research project or a first full-time role, in Bangkok or remote.**
 
-[Portfolio](https://thetnaingoo2004.github.io/portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/thet-naing-oo-7393ba28a) &nbsp;·&nbsp; [Email](mailto:thetnaingoo1224@gmail.com)
+[Portfolio](https://thetnaingoo2004.github.io/portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/thet-naing-oo-7393ba28a) &nbsp;·&nbsp; [Email](mailto:thetnaingoo1224@gmail.com) &nbsp;·&nbsp; [WhatsApp](https://wa.me/66943583461) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/aamin.hameed/)
 
 ## KBYOU, 1st place at KBU Hackathon 2026
 
